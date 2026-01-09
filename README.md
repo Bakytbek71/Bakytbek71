@@ -1,16 +1,24 @@
-## Hi there 👋
+## Senior AutoCAD Drafter 2D / CAD Specialist
 
-<!--
-**Bakytbek71/Bakytbek71** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professional AutoCAD drafter with **20+ years of experience**
+in construction and technical documentation.
 
-Here are some ideas to get you started:
+### Expertise
+- Working drawings
+- Plans, sections, elevations
+- Construction details and nodes
+- Redline corrections and as-built documentation
+- Clean layer structure and standards
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Software
+- AutoCAD (2D/Technical drawings)
+
+### Portfolio
+📁 GitHub projects:
+https://github.com/Bakytbek71
+
+### Availability
+- Remote work
+- Contract / project-based cooperation
+
+📩 Contact: banakuasar.bd@gmail.com
